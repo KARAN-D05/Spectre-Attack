@@ -187,9 +187,8 @@ To reduce this background bias, `leak_byte()` performs two experiments for each 
 - A control round using a valid index, recording results in `control_hits`.
 
 The score for each candidate is calculated as:
-`asm
-Score(i) = AttackHits(i) - ControlHits(i)
-`
+
+> Score(i) = AttackHits(i) - ControlHits(i)
 
 The candidate with the highest score is selected as the recovered byte.
 
