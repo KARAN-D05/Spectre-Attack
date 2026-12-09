@@ -61,7 +61,7 @@ This technique is called **Flush+Reload**. It uses cache-state observations and 
 
 ## ⚙️ What this code does
 
-`Spectre.c` implements a Spectre Variant 1 gadget and a cache-timing experiment that attempts to recover a secret through speculative execution.
+`Spectre_*.c` implements a Spectre Variant 1 gadget and a cache-timing experiment that attempts to recover a secret through speculative execution.
 
 ### Setup
 The secret string is stored directly after a small public array inside the same memory buffer:
