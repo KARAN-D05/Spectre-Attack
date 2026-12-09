@@ -224,11 +224,10 @@ This process continues until the entire secret string has been processed.
 - **Hardware dependence:** branch prediction behavior, speculative execution policies, cache organization, and security mitigations differ across processor implementations.
 
 ## 📚 References
-
-- Kocher et al., *Spectre Attacks: Exploiting Speculative Execution* (2019).
-- Google Project Zero, *Reading privileged memory with a side-channel* (2018).
-- Intel, *Speculative Execution Side Channel Mitigations* (whitepaper).
-- Linux kernel documentation, *Spectre Variant 1 mitigations*.
+1. Kocher et al., [*Spectre Attacks: Exploiting Speculative Execution*](https://doi.org/10.1109/SP.2019.00002) (IEEE Symposium on Security and Privacy, 2019).
+2. Google Project Zero, [*Reading privileged memory with a side-channel*](https://projectzero.google/2018/01/reading-privileged-memory-with-side.html) (2018).
+3. Intel, [*Speculative Execution Side Channel Mitigations*](https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/speculative-execution-side-channel-mitigations.html).
+4. Linux Kernel Documentation, [*Spectre Side Channels*](https://docs.kernel.org/admin-guide/hw-vuln/spectre.html).
 
 ### Testing Environment
 
