@@ -8,9 +8,9 @@
 #include <x86intrin.h>
 
 #define ARRAY1_LEN   16
-#define STRIDE       512     // spreads probe lines across cache sets
-#define TRAIN_ROUNDS 30      // victim calls per probe round (in-bounds training)
-#define ATTEMPTS     2000    // attack attempts per secret byte
+#define STRIDE       512   
+#define TRAIN_ROUNDS 30     
+#define ATTEMPTS     2000   
 
 static const char SECRET[] = "The Magic Words are Squeamish Ossifrage.";
 #define SECRET_LEN (sizeof(SECRET) - 1)
