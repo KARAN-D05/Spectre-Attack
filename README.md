@@ -1,11 +1,11 @@
 # Spectre-Attack
 
-<p align="center">
-  <img src="images/spectre-logo.svg" width="50">
-</p>
-
 A demonstration of Spectre Variant 1 (Bounds Check Bypass) in C for x86-64 Linux. The program demonstrates how speculative execution can leak a secret through a cache-timing side channel.
 The program reads only memory inside its own process. It does not access other processes, the kernel, or any external system.
+
+<p align="center">
+  <img src="images/spectre-logo.svg" width="150">
+</p>
 
 ## 🧠 What is Spectre?
 Spectre is a class of hardware vulnerabilities disclosed in January 2018 by Paul Kocher and collaborators, and documented in *"Spectre Attacks: Exploiting Speculative Execution"* (2019). Variant 1, the subject of this demonstration, is tracked as CVE-2017-5753.
