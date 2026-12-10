@@ -1,4 +1,4 @@
-# Spectre-Attack
+# Spectre Attack
 
 <p align="center">
   <img src="images/spectre-logo.svg" width="150">
