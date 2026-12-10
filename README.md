@@ -1,4 +1,9 @@
 # Spectre-Attack
+
+<p align="center">
+  <img src="images/spectre-logo.svg" width="180">
+</p>
+
 A demonstration of Spectre Variant 1 (Bounds Check Bypass) in C for x86-64 Linux. The program demonstrates how speculative execution can leak a secret through a cache-timing side channel.
 The program reads only memory inside its own process. It does not access other processes, the kernel, or any external system.
 
