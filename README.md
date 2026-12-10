@@ -1,5 +1,5 @@
 # Spectre-Attack
-An educational demonstration of Spectre Variant 1 (Bounds Check Bypass) in C for x86-64 Linux. The program demonstrates how speculative execution can leak a secret through a cache-timing side channel.
+A demonstration of Spectre Variant 1 (Bounds Check Bypass) in C for x86-64 Linux. The program demonstrates how speculative execution can leak a secret through a cache-timing side channel.
 The program reads only memory inside its own process. It does not access other processes, the kernel, or any external system.
 
 ## 🧠 What is Spectre?
