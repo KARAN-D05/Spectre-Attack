@@ -8,14 +8,12 @@ A demonstration of Spectre Variant 1 (Bounds Check Bypass) in C for x86-64 Linux
 The program reads only memory inside its own process. It does not access other processes, the kernel, or any external system.
 
 ## 🛠️ Tools & Technologies
-![C](https://img.shields.io/badge/C-Programming-00599C?style=flat-square)
 ![x86-64](https://img.shields.io/badge/x86--64-Architecture-0071C5?style=flat-square)
 ![GCC](https://img.shields.io/badge/GCC-Compiler-4EAA25?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-Environment-FCC624?style=flat-square)
 ![WSL2](https://img.shields.io/badge/WSL2-Development-4D4D4D?style=flat-square)
 ![RDTSCP](https://img.shields.io/badge/RDTSCP-Timing-8E24AA?style=flat-square)
 ![CLFLUSH](https://img.shields.io/badge/CLFLUSH-Cache_Control-D81B60?style=flat-square)
-![Spectre](https://img.shields.io/badge/Spectre-V1-DC322F?style=flat-square)
 
 ## 🧠 What is Spectre?
 Spectre is a class of hardware vulnerabilities disclosed in January 2018 by Paul Kocher and collaborators, and documented in *"Spectre Attacks: Exploiting Speculative Execution"* (2019). Variant 1, the subject of this demonstration, is tracked as CVE-2017-5753.
