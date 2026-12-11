@@ -8,7 +8,7 @@ A demonstration of Spectre Variant 1 (Bounds Check Bypass) in C for x86-64 Linux
 The program reads only memory inside its own process. It does not access other processes, the kernel, or any external system.
 
 ## 🛠️ Tools & Technologies
-![Spectre](https://img.shields.io/badge/Spectre-V1-2962FF?style=flat-square)
+![Spectre](https://img.shields.io/badge/Spectre-V1-00897B?style=flat-square)
 ![x86-64](https://img.shields.io/badge/x86--64-Architecture-0071C5?style=flat-square)
 ![GCC](https://img.shields.io/badge/GCC-Compiler-4EAA25?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-Environment-FCC624?style=flat-square)
