@@ -94,8 +94,6 @@ A valid index is below 16. Indices 16 and above point into the secret, providing
 
 The stride also affects cache-set mapping, spatial locality, and potential measurement interference. It does not guarantee that every candidate maps to a different cache set.
 
-A stride of 4096 bytes produced misleading results during testing on the target environment, likely due to cache-set mapping and associated measurement effects.
-
 ### The gadget
 
 ```c
