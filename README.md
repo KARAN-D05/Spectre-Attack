@@ -14,7 +14,7 @@ The program reads only memory inside its own process. It does not access other p
 ![Linux](https://img.shields.io/badge/Linux-Environment-FCC624?style=flat-square)
 ![WSL2](https://img.shields.io/badge/WSL2-Development-DC322F?style=flat-square)
 ![RDTSCP](https://img.shields.io/badge/RDTSCP-Timing-8E24AA?style=flat-square)
-![CLFLUSH](https://img.shields.io/badge/CLFLUSH-Cache_Control-D81B60?style=flat-square)
+![CLFLUSH](https://img.shields.io/badge/CLFLUSH-Cache-D81B60?style=flat-square)
 
 ## 🧠 What is Spectre?
 Spectre is a class of hardware vulnerabilities disclosed in January 2018 by Paul Kocher and collaborators, and documented in *"Spectre Attacks: Exploiting Speculative Execution"* (2019). Variant 1, the subject of this demonstration, is tracked as CVE-2017-5753.
